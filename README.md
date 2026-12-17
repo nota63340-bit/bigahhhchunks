@@ -5,7 +5,9 @@ Bigahhchunks name list:
 - bigahhh-chunks
 - big ahh chunks
 - bigestahhestchunks
-- sgvk (bad)
+- AhhhBigChunks
+- AboveSVGKchunks
+- sgvk (bad. Death sentence)
   
 BigAhhChunks is an extremely powerful lod mod that is gonna come out in December
 
